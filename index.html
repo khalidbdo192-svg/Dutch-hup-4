@@ -89,11 +89,11 @@ document.getElementById("applyForm").addEventListener("submit", async function (
     }
 
     throw new Error(result.message || "Your application could not be submitted.");
-  } catch (error) {
-    alert("Sorry, your application could not be submitted. Please try again.");
-    button.disabled = false;
-    button.textContent = originalText;
-  }
+} catch (error) {
+  alert("Error: " + error.message);
+  button.disabled = false;
+  button.textContent = originalText;
+}
 });
 </script>
 
